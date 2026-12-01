@@ -2,10 +2,10 @@
 
 ![Workflow Status](https://github.com/SkyEagle888/coding-agent-monitor/actions/workflows/monitor.yml/badge.svg?branch=main)
 
-*Last updated: 2026-11-30 19:38:24 HKT*
+*Last updated: 2026-12-02 03:20:00 HKT*
 
 | Tool | Current Version | Release Date | Link |
 |------|-----------------|--------------|------|
 | 🟧 qwen-code | `sdk-typescript-v0.1.41` | 2026-11-30 03:14:12 HKT | [Release](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41) |
 | 🟩 opencode | `v1.19.6` | 2026-11-17 15:21:32 HKT | [Release](https://github.com/anomalyco/opencode/releases/tag/v1.19.6) |
-| 🟥 oh-my-opencode | `v5.1.88` | 2026-11-30 15:46:28 HKT | [Release](https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.88) |
+| 🟥 oh-my-opencode | `v5.1.90` | 2026-11-30 22:15:05 HKT | [Release](https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.90) |
