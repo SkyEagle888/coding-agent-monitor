@@ -2,6 +2,7 @@
 
 | Date | Tool | Change | Details |
 |------|------|--------|--------|
+| 2026-12-06 | oh-my-opencode | `v5.1.99` → `v5.1.100` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
 | 2026-12-05 | oh-my-opencode | `v5.1.92` → `v5.1.99` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
 | 2026-12-04 | opencode | `v2.4.4` → `v2.4.5` | [Release](https://github.com/search?q=opencode+releases) |
 | 2026-12-03 | opencode | `v1.19.6` → `v2.4.4` | [Release](https://github.com/search?q=opencode+releases) |
