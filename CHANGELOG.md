@@ -2,6 +2,9 @@
 
 | Date | Tool | Change | Details |
 |------|------|--------|--------|
+| 2026-12-17 | oh-my-opencode | `v5.1.139` → `v5.1.141` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
+| 2026-12-17 | opencode | `process-daemon-v0.6.1` → `v2.6.3` | [Release](https://github.com/search?q=opencode+releases) |
+| 2026-12-17 | qwen-code | `sdk-typescript-v0.1.56` → `sdk-typescript-v0.1.57` | [Release](https://github.com/search?q=qwen-code+releases) |
 | 2026-12-17 | oh-my-opencode | `v5.1.130` → `v5.1.139` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
 | 2026-12-11 | opencode | `v2.5.1` → `process-daemon-v0.6.1` | [Release](https://github.com/search?q=opencode+releases) |
 | 2026-12-17 | qwen-code | `sdk-typescript-v0.1.55` → `sdk-typescript-v0.1.56` | [Release](https://github.com/search?q=qwen-code+releases) |
