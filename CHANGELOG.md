@@ -2,6 +2,8 @@
 
 | Date | Tool | Change | Details |
 |------|------|--------|--------|
+| 2027-01-02 | oh-my-opencode | `v5.1.208` → `v5.1.213` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
+| 2027-01-02 | qwen-code | `sdk-typescript-v0.1.67` → `sdk-typescript-v0.1.68` | [Release](https://github.com/search?q=qwen-code+releases) |
 | 2027-01-01 | oh-my-opencode | `v5.1.207` → `v5.1.208` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
 | 2027-01-01 | qwen-code | `sdk-typescript-v0.1.66` → `sdk-typescript-v0.1.67` | [Release](https://github.com/search?q=qwen-code+releases) |
 | 2026-12-31 | oh-my-opencode | `v5.1.203` → `v5.1.207` | [Release](https://github.com/search?q=oh-my-opencode+releases) |
